@@ -1,0 +1,38 @@
+{
+    "name": "partic2/paddleocr2026",
+    "loaders": [
+        {
+            "name": "copyFiles",
+            "include": [
+                "assets/**/*",
+                "prebuilt/**/*"
+            ]
+        },
+        {
+            "name": "typescript"
+        }
+    ],
+    "clean":{
+    "include": [
+      "**/*.js","assets/**/*","prebuilt/**/*"
+    ],
+    "exclude": [
+      "data"
+    ]
+  },
+    "description": "ocr",
+    "extra": {
+        "partic2/packageManager/registry": {
+            "webui": {
+                "entry": "partic2/paddleocr2026/webui",
+                "label": "partic2/paddleocr2026"
+            },
+            "repositories": {
+                "partic2": [
+                    "https://gitee.com/partic/pxseed-${subname}.git",
+                    "https://github.com/partic2/pxseed-${subname}.git"
+                ]
+            }
+        }
+    }
+}
